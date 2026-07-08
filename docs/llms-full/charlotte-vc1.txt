@@ -1,0 +1,109 @@
+# Charlotte — Saint Vincent and the Grenadines Administrative Divisions
+
+> 20 localitys
+> Code: VC1
+> Coordinates: 13.275, -61.146
+> Last updated: 2026-07-08. License: CC-BY-4.0.
+
+## Localitys
+
+### Byera Village
+
+Code: VC1L002, Coordinates: 13.25, -61.117
+
+
+### Caratal Village
+
+Code: VC1L013, Coordinates: 13.284, -61.117
+
+
+### Chapmans
+
+Code: VC1L012, Coordinates: 13.292, -61.117
+
+
+### Chapmans
+
+Code: VC1L017, Coordinates: 13.286, -61.119
+
+
+### Colonarie
+
+Code: VC1L014, Coordinates: 13.24, -61.116
+
+
+### Friendly
+
+Code: VC1L010, Coordinates: 13.238, -61.117
+
+
+### Georgetown
+
+Code: VC1L001, Coordinates: 13.288, -61.13
+
+
+### London
+
+Code: VC1L003, Coordinates: 13.34, -61.125
+
+
+### Mt Grenan
+
+Code: VC1L020, Coordinates: 13.233, -61.128
+
+
+### New Sandy Bay Village
+
+Code: VC1L015, Coordinates: 13.351, -61.131
+
+
+### North Union
+
+Code: VC1L008, Coordinates: 13.217, -61.133
+
+
+### O&#39;Briens
+
+Code: VC1L018, Coordinates: 13.285, -61.149
+
+
+### Orange Hill
+
+Code: VC1L019, Coordinates: 13.314, -61.12
+
+
+### Overland
+
+Code: VC1L005, Coordinates: 13.334, -61.123
+
+
+### Rabaka
+
+Code: VC1L016, Coordinates: 13.3, -61.15
+
+
+### Sans Souci
+
+Code: VC1L007, Coordinates: 13.224, -61.131
+
+
+### Silver Spoon
+
+Code: VC1L006, Coordinates: 13.254, -61.137
+
+
+### South Rivers
+
+Code: VC1L011, Coordinates: 13.246, -61.142
+
+
+### Turema
+
+Code: VC1L009, Coordinates: 13.321, -61.144
+
+
+### Waterloo
+
+Code: VC1L004, Coordinates: 13.309, -61.124
+
+

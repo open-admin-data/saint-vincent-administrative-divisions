@@ -1,0 +1,4097 @@
+[
+  {
+    "id": "VC2L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mustique",
+      "en": "Mustique",
+      "slug": "mustique-vc2l001"
+    },
+    "code": {
+      "id": "VC2L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.873",
+      "lon": "-61.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Union",
+      "en": "Union",
+      "slug": "union-vc2l002"
+    },
+    "code": {
+      "id": "VC2L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Layou",
+      "en": "Layou",
+      "slug": "layou-vc3l001"
+    },
+    "code": {
+      "id": "VC3L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.189",
+      "lon": "-61.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Canouan",
+      "en": "Canouan",
+      "slug": "canouan-vc2l003"
+    },
+    "code": {
+      "id": "VC2L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.711",
+      "lon": "-61.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Port Elizabeth",
+      "en": "Port Elizabeth",
+      "slug": "port-elizabeth-vc2l004"
+    },
+    "code": {
+      "id": "VC2L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.017",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dovers",
+      "en": "Dovers",
+      "slug": "dovers-vc5l001"
+    },
+    "code": {
+      "id": "VC5L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.883",
+      "lon": "-61.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chateaubelair",
+      "en": "Chateaubelair",
+      "slug": "chateaubelair-vc4l001"
+    },
+    "code": {
+      "id": "VC4L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.283",
+      "lon": "-61.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Biabou",
+      "en": "Biabou",
+      "slug": "biabou-vc5l002"
+    },
+    "code": {
+      "id": "VC5L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.2",
+      "lon": "-61.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Georgetown",
+      "en": "Georgetown",
+      "slug": "georgetown-vc1l001"
+    },
+    "code": {
+      "id": "VC1L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.288",
+      "lon": "-61.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Byera Village",
+      "en": "Byera Village",
+      "slug": "byera-village-vc1l002"
+    },
+    "code": {
+      "id": "VC1L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.25",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Barrouallie",
+      "en": "Barrouallie",
+      "slug": "barrouallie-vc6l001"
+    },
+    "code": {
+      "id": "VC6L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.237",
+      "lon": "-61.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Pompe",
+      "en": "La Pompe",
+      "slug": "la-pompe-vc2l005"
+    },
+    "code": {
+      "id": "VC2L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.987",
+      "lon": "-61.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cumberland",
+      "en": "Cumberland",
+      "slug": "cumberland-vc4l002"
+    },
+    "code": {
+      "id": "VC4L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.267",
+      "lon": "-61.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Redemption",
+      "en": "Redemption",
+      "slug": "redemption-vc3l002"
+    },
+    "code": {
+      "id": "VC3L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.164",
+      "lon": "-61.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Belmont",
+      "en": "Belmont",
+      "slug": "belmont-vc5l003"
+    },
+    "code": {
+      "id": "VC5L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.005",
+      "lon": "-61.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Peruvian Vale",
+      "en": "Peruvian Vale",
+      "slug": "peruvian-vale-vc5l004"
+    },
+    "code": {
+      "id": "VC5L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.177",
+      "lon": "-61.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "London",
+      "en": "London",
+      "slug": "london-vc1l003"
+    },
+    "code": {
+      "id": "VC1L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.34",
+      "lon": "-61.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Waterloo",
+      "en": "Waterloo",
+      "slug": "waterloo-vc1l004"
+    },
+    "code": {
+      "id": "VC1L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.309",
+      "lon": "-61.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Buccament",
+      "en": "Buccament",
+      "slug": "buccament-vc3l003"
+    },
+    "code": {
+      "id": "VC3L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.193",
+      "lon": "-61.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Jerome Village",
+      "en": "Jerome Village",
+      "slug": "jerome-village-vc2l006"
+    },
+    "code": {
+      "id": "VC2L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.593",
+      "lon": "-61.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mesopotamia",
+      "en": "Mesopotamia",
+      "slug": "mesopotamia-vc5l005"
+    },
+    "code": {
+      "id": "VC5L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.167",
+      "lon": "-61.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Overland",
+      "en": "Overland",
+      "slug": "overland-vc1l005"
+    },
+    "code": {
+      "id": "VC1L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.334",
+      "lon": "-61.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Retreat",
+      "en": "Retreat",
+      "slug": "retreat-vc5l006"
+    },
+    "code": {
+      "id": "VC5L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.999",
+      "lon": "-61.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hermitage",
+      "en": "Hermitage",
+      "slug": "hermitage-vc6l002"
+    },
+    "code": {
+      "id": "VC6L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.25",
+      "lon": "-61.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Silver Spoon",
+      "en": "Silver Spoon",
+      "slug": "silver-spoon-vc1l006"
+    },
+    "code": {
+      "id": "VC1L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.254",
+      "lon": "-61.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cheltenham",
+      "en": "Cheltenham",
+      "slug": "cheltenham-vc5l007"
+    },
+    "code": {
+      "id": "VC5L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.893",
+      "lon": "-61.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Fancy",
+      "en": "Fancy",
+      "slug": "fancy-vc4l003"
+    },
+    "code": {
+      "id": "VC4L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.381",
+      "lon": "-61.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Paget Farm",
+      "en": "Paget Farm",
+      "slug": "paget-farm-vc2l007"
+    },
+    "code": {
+      "id": "VC2L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.988",
+      "lon": "-61.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Adelphi",
+      "en": "Adelphi",
+      "slug": "adelphi-vc5l008"
+    },
+    "code": {
+      "id": "VC5L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.19",
+      "lon": "-61.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rose Bank",
+      "en": "Rose Bank",
+      "slug": "rose-bank-vc4l004"
+    },
+    "code": {
+      "id": "VC4L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.284",
+      "lon": "-61.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rosehall",
+      "en": "Rosehall",
+      "slug": "rosehall-vc4l005"
+    },
+    "code": {
+      "id": "VC4L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.273",
+      "lon": "-61.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sans Souci",
+      "en": "Sans Souci",
+      "slug": "sans-souci-vc1l007"
+    },
+    "code": {
+      "id": "VC1L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.224",
+      "lon": "-61.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Prospect",
+      "en": "Prospect",
+      "slug": "prospect-vc5l009"
+    },
+    "code": {
+      "id": "VC5L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.131",
+      "lon": "-61.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Stubbs",
+      "en": "Stubbs",
+      "slug": "stubbs-vc5l010"
+    },
+    "code": {
+      "id": "VC5L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.148",
+      "lon": "-61.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Wallilabou",
+      "en": "Wallilabou",
+      "slug": "wallilabou-vc6l003"
+    },
+    "code": {
+      "id": "VC6L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.248",
+      "lon": "-61.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dubois",
+      "en": "Dubois",
+      "slug": "dubois-vc3l004"
+    },
+    "code": {
+      "id": "VC3L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.183",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Big Sands",
+      "en": "Big Sands",
+      "slug": "big-sands-vc2l008"
+    },
+    "code": {
+      "id": "VC2L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.604",
+      "lon": "-61.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Questelles",
+      "en": "Questelles",
+      "slug": "questelles-vc5l011"
+    },
+    "code": {
+      "id": "VC5L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.167",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "North Union",
+      "en": "North Union",
+      "slug": "north-union-vc1l008"
+    },
+    "code": {
+      "id": "VC1L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.217",
+      "lon": "-61.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lovell Village",
+      "en": "Lovell Village",
+      "slug": "lovell-village-vc5l012"
+    },
+    "code": {
+      "id": "VC5L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.884",
+      "lon": "-61.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Richmond Vale",
+      "en": "Richmond Vale",
+      "slug": "richmond-vale-vc4l006"
+    },
+    "code": {
+      "id": "VC4L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.284",
+      "lon": "-61.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Belmont",
+      "en": "Belmont",
+      "slug": "belmont-vc5l013"
+    },
+    "code": {
+      "id": "VC5L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.15",
+      "lon": "-61.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Troumaka",
+      "en": "Troumaka",
+      "slug": "troumaka-vc4l007"
+    },
+    "code": {
+      "id": "VC4L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.28",
+      "lon": "-61.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Turema",
+      "en": "Turema",
+      "slug": "turema-vc1l009"
+    },
+    "code": {
+      "id": "VC1L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.321",
+      "lon": "-61.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Edinboro",
+      "en": "Edinboro",
+      "slug": "edinboro-vc3l005"
+    },
+    "code": {
+      "id": "VC3L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.16",
+      "lon": "-61.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Adams",
+      "en": "Adams",
+      "slug": "adams-vc2l009"
+    },
+    "code": {
+      "id": "VC2L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.992",
+      "lon": "-61.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Francois",
+      "en": "Francois",
+      "slug": "francois-vc3l006"
+    },
+    "code": {
+      "id": "VC3L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.206",
+      "lon": "-61.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Friendly",
+      "en": "Friendly",
+      "slug": "friendly-vc1l010"
+    },
+    "code": {
+      "id": "VC1L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.238",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gellizeau",
+      "en": "Gellizeau",
+      "slug": "gellizeau-vc2l010"
+    },
+    "code": {
+      "id": "VC2L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.993",
+      "lon": "-61.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Charlestown",
+      "en": "Charlestown",
+      "slug": "charlestown-vc2l011"
+    },
+    "code": {
+      "id": "VC2L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.7",
+      "lon": "-61.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "South Rivers",
+      "en": "South Rivers",
+      "slug": "south-rivers-vc1l011"
+    },
+    "code": {
+      "id": "VC1L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.246",
+      "lon": "-61.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Wallibou",
+      "en": "Wallibou",
+      "slug": "wallibou-vc4l008"
+    },
+    "code": {
+      "id": "VC4L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.312",
+      "lon": "-61.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Derrick",
+      "en": "Derrick",
+      "slug": "derrick-vc5l014"
+    },
+    "code": {
+      "id": "VC5L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.992",
+      "lon": "-61.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Brighton Village",
+      "en": "Brighton Village",
+      "slug": "brighton-village-vc5l015"
+    },
+    "code": {
+      "id": "VC5L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.136",
+      "lon": "-61.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Clare Valley",
+      "en": "Clare Valley",
+      "slug": "clare-valley-vc3l007"
+    },
+    "code": {
+      "id": "VC3L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.18",
+      "lon": "-61.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vermont",
+      "en": "Vermont",
+      "slug": "vermont-vc3l008"
+    },
+    "code": {
+      "id": "VC3L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.204",
+      "lon": "-61.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chapmans",
+      "en": "Chapmans",
+      "slug": "chapmans-vc1l012"
+    },
+    "code": {
+      "id": "VC1L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.292",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rutland Vale",
+      "en": "Rutland Vale",
+      "slug": "rutland-vale-vc6l004"
+    },
+    "code": {
+      "id": "VC6L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.21",
+      "lon": "-61.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Caratal Village",
+      "en": "Caratal Village",
+      "slug": "caratal-village-vc1l013"
+    },
+    "code": {
+      "id": "VC1L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.284",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Keartons",
+      "en": "Keartons",
+      "slug": "keartons-vc6l005"
+    },
+    "code": {
+      "id": "VC6L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.243",
+      "lon": "-61.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Spring Village",
+      "en": "Spring Village",
+      "slug": "spring-village-vc4l009"
+    },
+    "code": {
+      "id": "VC4L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.262",
+      "lon": "-61.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Arnos Vale",
+      "en": "Arnos Vale",
+      "slug": "arnos-vale-vc5l016"
+    },
+    "code": {
+      "id": "VC5L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.142",
+      "lon": "-61.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ashton",
+      "en": "Ashton",
+      "slug": "ashton-vc2l012"
+    },
+    "code": {
+      "id": "VC2L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.595",
+      "lon": "-61.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Richmond",
+      "en": "Richmond",
+      "slug": "richmond-vc4l010"
+    },
+    "code": {
+      "id": "VC4L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.303",
+      "lon": "-61.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Greathead",
+      "en": "Greathead",
+      "slug": "greathead-vc5l017"
+    },
+    "code": {
+      "id": "VC5L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.142",
+      "lon": "-61.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Greiggs",
+      "en": "Greiggs",
+      "slug": "greiggs-vc5l018"
+    },
+    "code": {
+      "id": "VC5L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.2",
+      "lon": "-61.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L019",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Camden Park",
+      "en": "Camden Park",
+      "slug": "camden-park-vc5l019"
+    },
+    "code": {
+      "id": "VC5L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.167",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Goat Hill",
+      "en": "Goat Hill",
+      "slug": "goat-hill-vc2l013"
+    },
+    "code": {
+      "id": "VC2L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.596",
+      "lon": "-61.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Colonarie",
+      "en": "Colonarie",
+      "slug": "colonarie-vc1l014"
+    },
+    "code": {
+      "id": "VC1L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.24",
+      "lon": "-61.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L020",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chauncey",
+      "en": "Chauncey",
+      "slug": "chauncey-vc5l020"
+    },
+    "code": {
+      "id": "VC5L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.167",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L021",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Montrose",
+      "en": "Montrose",
+      "slug": "montrose-vc5l021"
+    },
+    "code": {
+      "id": "VC5L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.167",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L022",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Liberty Lodge",
+      "en": "Liberty Lodge",
+      "slug": "liberty-lodge-vc5l022"
+    },
+    "code": {
+      "id": "VC5L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.166",
+      "lon": "-61.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L023",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ribishi",
+      "en": "Ribishi",
+      "slug": "ribishi-vc5l023"
+    },
+    "code": {
+      "id": "VC5L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.133",
+      "lon": "-61.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "New Sandy Bay Village",
+      "en": "New Sandy Bay Village",
+      "slug": "new-sandy-bay-village-vc1l015"
+    },
+    "code": {
+      "id": "VC1L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.351",
+      "lon": "-61.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Clifton",
+      "en": "Clifton",
+      "slug": "clifton-vc2l014"
+    },
+    "code": {
+      "id": "VC2L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.597",
+      "lon": "-61.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rabaka",
+      "en": "Rabaka",
+      "slug": "rabaka-vc1l016"
+    },
+    "code": {
+      "id": "VC1L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.3",
+      "lon": "-61.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chapmans",
+      "en": "Chapmans",
+      "slug": "chapmans-vc1l017"
+    },
+    "code": {
+      "id": "VC1L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.286",
+      "lon": "-61.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Friendship",
+      "en": "Friendship",
+      "slug": "friendship-vc2l015"
+    },
+    "code": {
+      "id": "VC2L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.992",
+      "lon": "-61.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "O'Briens",
+      "en": "O'Briens",
+      "slug": "o-briens-vc1l018"
+    },
+    "code": {
+      "id": "VC1L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.285",
+      "lon": "-61.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L024",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Richland Park",
+      "en": "Richland Park",
+      "slug": "richland-park-vc5l024"
+    },
+    "code": {
+      "id": "VC5L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.2",
+      "lon": "-61.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L025",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Calliaqua",
+      "en": "Calliaqua",
+      "slug": "calliaqua-vc5l025"
+    },
+    "code": {
+      "id": "VC5L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.129",
+      "lon": "-61.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Owia",
+      "en": "Owia",
+      "slug": "owia-vc4l011"
+    },
+    "code": {
+      "id": "VC4L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.375",
+      "lon": "-61.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L026",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lower Bay",
+      "en": "Lower Bay",
+      "slug": "lower-bay-vc5l026"
+    },
+    "code": {
+      "id": "VC5L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.996",
+      "lon": "-61.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC3L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pembroke",
+      "en": "Pembroke",
+      "slug": "pembroke-vc3l009"
+    },
+    "code": {
+      "id": "VC3L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC3",
+        "level": 1,
+        "name": {
+          "local": "Saint Andrew",
+          "en": "Saint Andrew",
+          "slug": "saint-andrew-vc3"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.182",
+      "lon": "-61.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Peter's Hope",
+      "en": "Peter's Hope",
+      "slug": "peter-s-hope-vc6l006"
+    },
+    "code": {
+      "id": "VC6L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.227",
+      "lon": "-61.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Old Wall",
+      "en": "Old Wall",
+      "slug": "old-wall-vc2l016"
+    },
+    "code": {
+      "id": "VC2L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.639",
+      "lon": "-61.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L019",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Orange Hill",
+      "en": "Orange Hill",
+      "slug": "orange-hill-vc1l019"
+    },
+    "code": {
+      "id": "VC1L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.314",
+      "lon": "-61.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L020",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mt Grenan",
+      "en": "Mt Grenan",
+      "slug": "mt-grenan-vc1l020"
+    },
+    "code": {
+      "id": "VC1L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.233",
+      "lon": "-61.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hamilton",
+      "en": "Hamilton",
+      "slug": "hamilton-vc2l017"
+    },
+    "code": {
+      "id": "VC2L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.013",
+      "lon": "-61.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Royston Park",
+      "en": "Royston Park",
+      "slug": "royston-park-vc2l018"
+    },
+    "code": {
+      "id": "VC2L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.882",
+      "lon": "-61.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC5L027",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Villa",
+      "en": "Villa",
+      "slug": "villa-vc5l027"
+    },
+    "code": {
+      "id": "VC5L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC5",
+        "level": 1,
+        "name": {
+          "local": "Saint George",
+          "en": "Saint George",
+          "slug": "saint-george-vc5"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.134",
+      "lon": "-61.2"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

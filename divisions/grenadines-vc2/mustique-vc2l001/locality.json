@@ -1,0 +1,45 @@
+{
+  "id": "VC2L001",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mustique",
+    "en": "Mustique",
+    "slug": "mustique-vc2l001"
+  },
+  "code": {
+    "id": "VC2L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC2",
+    "level": 1,
+    "name": {
+      "local": "Grenadines",
+      "en": "Grenadines",
+      "slug": "grenadines-vc2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.873",
+    "lon": "-61.188"
+  },
+  "metadata": {},
+  "source": {}
+}

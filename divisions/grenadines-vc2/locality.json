@@ -1,0 +1,812 @@
+[
+  {
+    "id": "VC2L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Adams",
+      "en": "Adams",
+      "slug": "adams-vc2l009"
+    },
+    "code": {
+      "id": "VC2L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.992",
+      "lon": "-61.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ashton",
+      "en": "Ashton",
+      "slug": "ashton-vc2l012"
+    },
+    "code": {
+      "id": "VC2L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.595",
+      "lon": "-61.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Big Sands",
+      "en": "Big Sands",
+      "slug": "big-sands-vc2l008"
+    },
+    "code": {
+      "id": "VC2L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.604",
+      "lon": "-61.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Canouan",
+      "en": "Canouan",
+      "slug": "canouan-vc2l003"
+    },
+    "code": {
+      "id": "VC2L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.711",
+      "lon": "-61.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Charlestown",
+      "en": "Charlestown",
+      "slug": "charlestown-vc2l011"
+    },
+    "code": {
+      "id": "VC2L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.7",
+      "lon": "-61.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Clifton",
+      "en": "Clifton",
+      "slug": "clifton-vc2l014"
+    },
+    "code": {
+      "id": "VC2L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.597",
+      "lon": "-61.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Friendship",
+      "en": "Friendship",
+      "slug": "friendship-vc2l015"
+    },
+    "code": {
+      "id": "VC2L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.992",
+      "lon": "-61.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gellizeau",
+      "en": "Gellizeau",
+      "slug": "gellizeau-vc2l010"
+    },
+    "code": {
+      "id": "VC2L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.993",
+      "lon": "-61.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Goat Hill",
+      "en": "Goat Hill",
+      "slug": "goat-hill-vc2l013"
+    },
+    "code": {
+      "id": "VC2L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.596",
+      "lon": "-61.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hamilton",
+      "en": "Hamilton",
+      "slug": "hamilton-vc2l017"
+    },
+    "code": {
+      "id": "VC2L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.013",
+      "lon": "-61.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Jerome Village",
+      "en": "Jerome Village",
+      "slug": "jerome-village-vc2l006"
+    },
+    "code": {
+      "id": "VC2L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.593",
+      "lon": "-61.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Pompe",
+      "en": "La Pompe",
+      "slug": "la-pompe-vc2l005"
+    },
+    "code": {
+      "id": "VC2L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.987",
+      "lon": "-61.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mustique",
+      "en": "Mustique",
+      "slug": "mustique-vc2l001"
+    },
+    "code": {
+      "id": "VC2L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.873",
+      "lon": "-61.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Old Wall",
+      "en": "Old Wall",
+      "slug": "old-wall-vc2l016"
+    },
+    "code": {
+      "id": "VC2L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.639",
+      "lon": "-61.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Paget Farm",
+      "en": "Paget Farm",
+      "slug": "paget-farm-vc2l007"
+    },
+    "code": {
+      "id": "VC2L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.988",
+      "lon": "-61.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Port Elizabeth",
+      "en": "Port Elizabeth",
+      "slug": "port-elizabeth-vc2l004"
+    },
+    "code": {
+      "id": "VC2L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.017",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Royston Park",
+      "en": "Royston Park",
+      "slug": "royston-park-vc2l018"
+    },
+    "code": {
+      "id": "VC2L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.882",
+      "lon": "-61.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC2L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Union",
+      "en": "Union",
+      "slug": "union-vc2l002"
+    },
+    "code": {
+      "id": "VC2L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC2",
+        "level": 1,
+        "name": {
+          "local": "Grenadines",
+          "en": "Grenadines",
+          "slug": "grenadines-vc2"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13",
+      "lon": "-61.233"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "VC1L003",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "London",
+    "en": "London",
+    "slug": "london-vc1l003"
+  },
+  "code": {
+    "id": "VC1L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC1",
+    "level": 1,
+    "name": {
+      "local": "Charlotte",
+      "en": "Charlotte",
+      "slug": "charlotte-vc1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.34",
+    "lon": "-61.125"
+  },
+  "metadata": {},
+  "source": {}
+}

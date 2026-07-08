@@ -1,0 +1,45 @@
+{
+  "id": "VC3L009",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Pembroke",
+    "en": "Pembroke",
+    "slug": "pembroke-vc3l009"
+  },
+  "code": {
+    "id": "VC3L009",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC3",
+    "level": 1,
+    "name": {
+      "local": "Saint Andrew",
+      "en": "Saint Andrew",
+      "slug": "saint-andrew-vc3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.182",
+    "lon": "-61.251"
+  },
+  "metadata": {},
+  "source": {}
+}

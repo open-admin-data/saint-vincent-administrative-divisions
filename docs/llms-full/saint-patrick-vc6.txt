@@ -1,0 +1,39 @@
+# Saint Patrick — Saint Vincent and the Grenadines Administrative Divisions
+
+> 6 localitys
+> Code: VC6
+> Coordinates: 13.238, -61.237
+> Last updated: 2026-07-08. License: CC-BY-4.0.
+
+## Localitys
+
+### Barrouallie
+
+Code: VC6L001, Coordinates: 13.237, -61.273
+
+
+### Hermitage
+
+Code: VC6L002, Coordinates: 13.25, -61.217
+
+
+### Keartons
+
+Code: VC6L005, Coordinates: 13.243, -61.273
+
+
+### Peter&#39;s Hope
+
+Code: VC6L006, Coordinates: 13.227, -61.269
+
+
+### Rutland Vale
+
+Code: VC6L004, Coordinates: 13.21, -61.263
+
+
+### Wallilabou
+
+Code: VC6L003, Coordinates: 13.248, -61.269
+
+

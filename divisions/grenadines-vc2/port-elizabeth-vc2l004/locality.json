@@ -1,0 +1,45 @@
+{
+  "id": "VC2L004",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Port Elizabeth",
+    "en": "Port Elizabeth",
+    "slug": "port-elizabeth-vc2l004"
+  },
+  "code": {
+    "id": "VC2L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC2",
+    "level": 1,
+    "name": {
+      "local": "Grenadines",
+      "en": "Grenadines",
+      "slug": "grenadines-vc2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.017",
+    "lon": "-61.233"
+  },
+  "metadata": {},
+  "source": {}
+}

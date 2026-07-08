@@ -1,0 +1,33 @@
+{
+  "id": "VC4",
+  "level": 1,
+  "level_name": {
+    "local": "Parish",
+    "en": "Parish"
+  },
+  "name": {
+    "local": "Saint David",
+    "en": "Saint David",
+    "slug": "saint-david-vc4"
+  },
+  "code": {
+    "id": "VC4",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.318",
+    "lon": "-61.201"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/vc/parishes/saint-david-vc4/",
+    "api": "https://openadmindata.org/api/vc/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "VC6L004",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Rutland Vale",
+    "en": "Rutland Vale",
+    "slug": "rutland-vale-vc6l004"
+  },
+  "code": {
+    "id": "VC6L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC6",
+    "level": 1,
+    "name": {
+      "local": "Saint Patrick",
+      "en": "Saint Patrick",
+      "slug": "saint-patrick-vc6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.21",
+    "lon": "-61.263"
+  },
+  "metadata": {},
+  "source": {}
+}

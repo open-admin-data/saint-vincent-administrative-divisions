@@ -1,0 +1,45 @@
+{
+  "id": "VC3L002",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Redemption",
+    "en": "Redemption",
+    "slug": "redemption-vc3l002"
+  },
+  "code": {
+    "id": "VC3L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC3",
+    "level": 1,
+    "name": {
+      "local": "Saint Andrew",
+      "en": "Saint Andrew",
+      "slug": "saint-andrew-vc3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.164",
+    "lon": "-61.229"
+  },
+  "metadata": {},
+  "source": {}
+}

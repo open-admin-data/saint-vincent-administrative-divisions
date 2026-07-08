@@ -1,0 +1,45 @@
+{
+  "id": "VC1L020",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mt Grenan",
+    "en": "Mt Grenan",
+    "slug": "mt-grenan-vc1l020"
+  },
+  "code": {
+    "id": "VC1L020",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC1",
+    "level": 1,
+    "name": {
+      "local": "Charlotte",
+      "en": "Charlotte",
+      "slug": "charlotte-vc1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.233",
+    "lon": "-61.128"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "VC1L006",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Silver Spoon",
+    "en": "Silver Spoon",
+    "slug": "silver-spoon-vc1l006"
+  },
+  "code": {
+    "id": "VC1L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC1",
+    "level": 1,
+    "name": {
+      "local": "Charlotte",
+      "en": "Charlotte",
+      "slug": "charlotte-vc1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.254",
+    "lon": "-61.137"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,497 @@
+[
+  {
+    "id": "VC4L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chateaubelair",
+      "en": "Chateaubelair",
+      "slug": "chateaubelair-vc4l001"
+    },
+    "code": {
+      "id": "VC4L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.283",
+      "lon": "-61.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cumberland",
+      "en": "Cumberland",
+      "slug": "cumberland-vc4l002"
+    },
+    "code": {
+      "id": "VC4L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.267",
+      "lon": "-61.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Fancy",
+      "en": "Fancy",
+      "slug": "fancy-vc4l003"
+    },
+    "code": {
+      "id": "VC4L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.381",
+      "lon": "-61.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Owia",
+      "en": "Owia",
+      "slug": "owia-vc4l011"
+    },
+    "code": {
+      "id": "VC4L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.375",
+      "lon": "-61.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Richmond",
+      "en": "Richmond",
+      "slug": "richmond-vc4l010"
+    },
+    "code": {
+      "id": "VC4L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.303",
+      "lon": "-61.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Richmond Vale",
+      "en": "Richmond Vale",
+      "slug": "richmond-vale-vc4l006"
+    },
+    "code": {
+      "id": "VC4L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.284",
+      "lon": "-61.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rose Bank",
+      "en": "Rose Bank",
+      "slug": "rose-bank-vc4l004"
+    },
+    "code": {
+      "id": "VC4L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.284",
+      "lon": "-61.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rosehall",
+      "en": "Rosehall",
+      "slug": "rosehall-vc4l005"
+    },
+    "code": {
+      "id": "VC4L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.273",
+      "lon": "-61.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Spring Village",
+      "en": "Spring Village",
+      "slug": "spring-village-vc4l009"
+    },
+    "code": {
+      "id": "VC4L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.262",
+      "lon": "-61.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Troumaka",
+      "en": "Troumaka",
+      "slug": "troumaka-vc4l007"
+    },
+    "code": {
+      "id": "VC4L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.28",
+      "lon": "-61.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC4L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Wallibou",
+      "en": "Wallibou",
+      "slug": "wallibou-vc4l008"
+    },
+    "code": {
+      "id": "VC4L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC4",
+      "level": 1,
+      "name": {
+        "local": "Saint David",
+        "en": "Saint David",
+        "slug": "saint-david-vc4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC4",
+        "level": 1,
+        "name": {
+          "local": "Saint David",
+          "en": "Saint David",
+          "slug": "saint-david-vc4"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.312",
+      "lon": "-61.232"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

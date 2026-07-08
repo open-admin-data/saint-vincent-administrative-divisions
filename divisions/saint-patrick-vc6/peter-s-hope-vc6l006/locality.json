@@ -1,0 +1,45 @@
+{
+  "id": "VC6L006",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Peter's Hope",
+    "en": "Peter's Hope",
+    "slug": "peter-s-hope-vc6l006"
+  },
+  "code": {
+    "id": "VC6L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC6",
+    "level": 1,
+    "name": {
+      "local": "Saint Patrick",
+      "en": "Saint Patrick",
+      "slug": "saint-patrick-vc6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.227",
+    "lon": "-61.269"
+  },
+  "metadata": {},
+  "source": {}
+}

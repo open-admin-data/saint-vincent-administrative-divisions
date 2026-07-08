@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VC6L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Barrouallie",
+      "en": "Barrouallie",
+      "slug": "barrouallie-vc6l001"
+    },
+    "code": {
+      "id": "VC6L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.237",
+      "lon": "-61.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hermitage",
+      "en": "Hermitage",
+      "slug": "hermitage-vc6l002"
+    },
+    "code": {
+      "id": "VC6L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.25",
+      "lon": "-61.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Keartons",
+      "en": "Keartons",
+      "slug": "keartons-vc6l005"
+    },
+    "code": {
+      "id": "VC6L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.243",
+      "lon": "-61.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Peter's Hope",
+      "en": "Peter's Hope",
+      "slug": "peter-s-hope-vc6l006"
+    },
+    "code": {
+      "id": "VC6L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.227",
+      "lon": "-61.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rutland Vale",
+      "en": "Rutland Vale",
+      "slug": "rutland-vale-vc6l004"
+    },
+    "code": {
+      "id": "VC6L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.21",
+      "lon": "-61.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC6L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Wallilabou",
+      "en": "Wallilabou",
+      "slug": "wallilabou-vc6l003"
+    },
+    "code": {
+      "id": "VC6L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC6",
+        "level": 1,
+        "name": {
+          "local": "Saint Patrick",
+          "en": "Saint Patrick",
+          "slug": "saint-patrick-vc6"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.248",
+      "lon": "-61.269"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

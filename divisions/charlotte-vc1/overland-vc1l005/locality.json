@@ -1,0 +1,45 @@
+{
+  "id": "VC1L005",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Overland",
+    "en": "Overland",
+    "slug": "overland-vc1l005"
+  },
+  "code": {
+    "id": "VC1L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC1",
+    "level": 1,
+    "name": {
+      "local": "Charlotte",
+      "en": "Charlotte",
+      "slug": "charlotte-vc1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.334",
+    "lon": "-61.123"
+  },
+  "metadata": {},
+  "source": {}
+}

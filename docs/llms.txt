@@ -1,0 +1,62 @@
+# Saint Vincent and the Grenadines Administrative Divisions
+
+> Open dataset of Saint Vincent and the Grenadines's administrative hierarchy:
+> 6 parishs, 91 localitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total parishs: 6
+- Total localitys: 91
+- Coordinates: included (all levels)
+- Last updated: 2026-07-08
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All parishs (JSON)](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/data/all-parish.json)
+- [All localitys (JSON)](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/data/all-locality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/data/schema.json)
+
+## Browse by Parish
+
+- [Charlotte](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/tree/main/divisions/charlotte-vc1/) — 20 localitys
+- [Grenadines](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/tree/main/divisions/grenadines-vc2/) — 18 localitys
+- [Saint Andrew](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/tree/main/divisions/saint-andrew-vc3/) — 9 localitys
+- [Saint David](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/tree/main/divisions/saint-david-vc4/) — 11 localitys
+- [Saint George](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/tree/main/divisions/saint-george-vc5/) — 27 localitys
+- [Saint Patrick](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/tree/main/divisions/saint-patrick-vc6/) — 6 localitys
+
+## Per-Parish Full Data
+
+- [Charlotte](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/docs/llms-full/charlotte-vc1.txt)
+- [Grenadines](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/docs/llms-full/grenadines-vc2.txt)
+- [Saint Andrew](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/docs/llms-full/saint-andrew-vc3.txt)
+- [Saint David](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/docs/llms-full/saint-david-vc4.txt)
+- [Saint George](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/docs/llms-full/saint-george-vc5.txt)
+- [Saint Patrick](https://raw.githubusercontent.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/main/docs/llms-full/saint-patrick-vc6.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (parish), 2 (locality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Saint Vincent and the Grenadines Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

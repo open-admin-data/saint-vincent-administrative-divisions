@@ -1,0 +1,99 @@
+# Grenadines — Saint Vincent and the Grenadines Administrative Divisions
+
+> 18 localitys
+> Code: VC2
+> Coordinates: 12.601, -61.43
+> Last updated: 2026-07-08. License: CC-BY-4.0.
+
+## Localitys
+
+### Adams
+
+Code: VC2L009, Coordinates: 12.992, -61.275
+
+
+### Ashton
+
+Code: VC2L012, Coordinates: 12.595, -61.435
+
+
+### Big Sands
+
+Code: VC2L008, Coordinates: 12.604, -61.423
+
+
+### Canouan
+
+Code: VC2L003, Coordinates: 12.711, -61.329
+
+
+### Charlestown
+
+Code: VC2L011, Coordinates: 12.7, -61.331
+
+
+### Clifton
+
+Code: VC2L014, Coordinates: 12.597, -61.417
+
+
+### Friendship
+
+Code: VC2L015, Coordinates: 12.992, -61.239
+
+
+### Gellizeau
+
+Code: VC2L010, Coordinates: 12.993, -61.271
+
+
+### Goat Hill
+
+Code: VC2L013, Coordinates: 12.596, -61.421
+
+
+### Hamilton
+
+Code: VC2L017, Coordinates: 13.013, -61.243
+
+
+### Jerome Village
+
+Code: VC2L006, Coordinates: 12.593, -61.427
+
+
+### La Pompe
+
+Code: VC2L005, Coordinates: 12.987, -61.244
+
+
+### Mustique
+
+Code: VC2L001, Coordinates: 12.873, -61.188
+
+
+### Old Wall
+
+Code: VC2L016, Coordinates: 12.639, -61.394
+
+
+### Paget Farm
+
+Code: VC2L007, Coordinates: 12.988, -61.254
+
+
+### Port Elizabeth
+
+Code: VC2L004, Coordinates: 13.017, -61.233
+
+
+### Royston Park
+
+Code: VC2L018, Coordinates: 12.882, -61.183
+
+
+### Union
+
+Code: VC2L002, Coordinates: 13, -61.233
+
+

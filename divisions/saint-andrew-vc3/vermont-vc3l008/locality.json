@@ -1,0 +1,45 @@
+{
+  "id": "VC3L008",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Vermont",
+    "en": "Vermont",
+    "slug": "vermont-vc3l008"
+  },
+  "code": {
+    "id": "VC3L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC3",
+    "level": 1,
+    "name": {
+      "local": "Saint Andrew",
+      "en": "Saint Andrew",
+      "slug": "saint-andrew-vc3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.204",
+    "lon": "-61.225"
+  },
+  "metadata": {},
+  "source": {}
+}

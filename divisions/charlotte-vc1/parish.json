@@ -1,0 +1,33 @@
+{
+  "id": "VC1",
+  "level": 1,
+  "level_name": {
+    "local": "Parish",
+    "en": "Parish"
+  },
+  "name": {
+    "local": "Charlotte",
+    "en": "Charlotte",
+    "slug": "charlotte-vc1"
+  },
+  "code": {
+    "id": "VC1",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.275",
+    "lon": "-61.146"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/vc/parishes/charlotte-vc1/",
+    "api": "https://openadmindata.org/api/vc/"
+  }
+}

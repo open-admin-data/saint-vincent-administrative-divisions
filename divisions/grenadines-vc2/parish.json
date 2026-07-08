@@ -1,0 +1,33 @@
+{
+  "id": "VC2",
+  "level": 1,
+  "level_name": {
+    "local": "Parish",
+    "en": "Parish"
+  },
+  "name": {
+    "local": "Grenadines",
+    "en": "Grenadines",
+    "slug": "grenadines-vc2"
+  },
+  "code": {
+    "id": "VC2",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.601",
+    "lon": "-61.43"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/vc/parishes/grenadines-vc2/",
+    "api": "https://openadmindata.org/api/vc/"
+  }
+}

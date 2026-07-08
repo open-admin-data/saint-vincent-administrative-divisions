@@ -1,0 +1,45 @@
+{
+  "id": "VC1L014",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Colonarie",
+    "en": "Colonarie",
+    "slug": "colonarie-vc1l014"
+  },
+  "code": {
+    "id": "VC1L014",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC1",
+    "level": 1,
+    "name": {
+      "local": "Charlotte",
+      "en": "Charlotte",
+      "slug": "charlotte-vc1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.24",
+    "lon": "-61.116"
+  },
+  "metadata": {},
+  "source": {}
+}

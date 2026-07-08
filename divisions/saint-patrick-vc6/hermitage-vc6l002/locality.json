@@ -1,0 +1,45 @@
+{
+  "id": "VC6L002",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Hermitage",
+    "en": "Hermitage",
+    "slug": "hermitage-vc6l002"
+  },
+  "code": {
+    "id": "VC6L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC6",
+    "level": 1,
+    "name": {
+      "local": "Saint Patrick",
+      "en": "Saint Patrick",
+      "slug": "saint-patrick-vc6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.25",
+    "lon": "-61.217"
+  },
+  "metadata": {},
+  "source": {}
+}

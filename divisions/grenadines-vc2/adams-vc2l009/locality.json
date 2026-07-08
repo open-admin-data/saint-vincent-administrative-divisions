@@ -1,0 +1,45 @@
+{
+  "id": "VC2L009",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Adams",
+    "en": "Adams",
+    "slug": "adams-vc2l009"
+  },
+  "code": {
+    "id": "VC2L009",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC2",
+    "level": 1,
+    "name": {
+      "local": "Grenadines",
+      "en": "Grenadines",
+      "slug": "grenadines-vc2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.992",
+    "lon": "-61.275"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "VC2L008",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Big Sands",
+    "en": "Big Sands",
+    "slug": "big-sands-vc2l008"
+  },
+  "code": {
+    "id": "VC2L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC2",
+    "level": 1,
+    "name": {
+      "local": "Grenadines",
+      "en": "Grenadines",
+      "slug": "grenadines-vc2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.604",
+    "lon": "-61.423"
+  },
+  "metadata": {},
+  "source": {}
+}

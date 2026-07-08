@@ -1,0 +1,23 @@
+# Saint Vincent and the Grenadines Administrative Divisions — Full Reference
+
+> Last updated: 2026-07-08. License: CC-BY-4.0.
+
+## Per-Parish Data Files
+
+- [Charlotte](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/blob/main/docs/llms-full/charlotte-vc1.txt) — 20 localitys
+- [Grenadines](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/blob/main/docs/llms-full/grenadines-vc2.txt) — 18 localitys
+- [Saint Andrew](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/blob/main/docs/llms-full/saint-andrew-vc3.txt) — 9 localitys
+- [Saint David](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/blob/main/docs/llms-full/saint-david-vc4.txt) — 11 localitys
+- [Saint George](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/blob/main/docs/llms-full/saint-george-vc5.txt) — 27 localitys
+- [Saint Patrick](https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions/blob/main/docs/llms-full/saint-patrick-vc6.txt) — 6 localitys
+
+## Summary
+
+| Parish | Localitys | 
+|---|---|
+| Charlotte | 20 | 
+| Grenadines | 18 | 
+| Saint Andrew | 9 | 
+| Saint David | 11 | 
+| Saint George | 27 | 
+| Saint Patrick | 6 | 

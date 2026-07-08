@@ -1,0 +1,8 @@
+# Data from Open Admin Data (https://openadmindata.org/vc/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/saint-vincent-and-the-grenadines-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.parish,children_count.locality,zip_codes,geo.lat,geo.lon,source_url
+VC1,1,Parish,Parish,Charlotte,Charlotte,charlotte-vc1,VC1,,,,,,20,,13.275,-61.146,https://openadmindata.org/vc/parishes/charlotte-vc1/
+VC2,1,Parish,Parish,Grenadines,Grenadines,grenadines-vc2,VC2,,,,,,18,,12.601,-61.43,https://openadmindata.org/vc/parishes/grenadines-vc2/
+VC3,1,Parish,Parish,Saint Andrew,Saint Andrew,saint-andrew-vc3,VC3,,,,,,9,,13.194,-61.24,https://openadmindata.org/vc/parishes/saint-andrew-vc3/
+VC4,1,Parish,Parish,Saint David,Saint David,saint-david-vc4,VC4,,,,,,11,,13.318,-61.201,https://openadmindata.org/vc/parishes/saint-david-vc4/
+VC5,1,Parish,Parish,Saint George,Saint George,saint-george-vc5,VC5,,,,,,27,,13.166,-61.187,https://openadmindata.org/vc/parishes/saint-george-vc5/
+VC6,1,Parish,Parish,Saint Patrick,Saint Patrick,saint-patrick-vc6,VC6,,,,,,6,,13.238,-61.237,https://openadmindata.org/vc/parishes/saint-patrick-vc6/

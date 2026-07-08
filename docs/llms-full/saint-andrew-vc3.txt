@@ -1,0 +1,54 @@
+# Saint Andrew — Saint Vincent and the Grenadines Administrative Divisions
+
+> 9 localitys
+> Code: VC3
+> Coordinates: 13.194, -61.24
+> Last updated: 2026-07-08. License: CC-BY-4.0.
+
+## Localitys
+
+### Buccament
+
+Code: VC3L003, Coordinates: 13.193, -61.267
+
+
+### Clare Valley
+
+Code: VC3L007, Coordinates: 13.18, -61.257
+
+
+### Dubois
+
+Code: VC3L004, Coordinates: 13.183, -61.233
+
+
+### Edinboro
+
+Code: VC3L005, Coordinates: 13.16, -61.236
+
+
+### Francois
+
+Code: VC3L006, Coordinates: 13.206, -61.22
+
+
+### Layou
+
+Code: VC3L001, Coordinates: 13.189, -61.267
+
+
+### Pembroke
+
+Code: VC3L009, Coordinates: 13.182, -61.251
+
+
+### Redemption
+
+Code: VC3L002, Coordinates: 13.164, -61.229
+
+
+### Vermont
+
+Code: VC3L008, Coordinates: 13.204, -61.225
+
+

@@ -1,0 +1,33 @@
+{
+  "id": "VC5",
+  "level": 1,
+  "level_name": {
+    "local": "Parish",
+    "en": "Parish"
+  },
+  "name": {
+    "local": "Saint George",
+    "en": "Saint George",
+    "slug": "saint-george-vc5"
+  },
+  "code": {
+    "id": "VC5",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.166",
+    "lon": "-61.187"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/vc/parishes/saint-george-vc5/",
+    "api": "https://openadmindata.org/api/vc/"
+  }
+}

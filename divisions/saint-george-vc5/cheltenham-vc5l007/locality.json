@@ -1,0 +1,45 @@
+{
+  "id": "VC5L007",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Cheltenham",
+    "en": "Cheltenham",
+    "slug": "cheltenham-vc5l007"
+  },
+  "code": {
+    "id": "VC5L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC5",
+    "level": 1,
+    "name": {
+      "local": "Saint George",
+      "en": "Saint George",
+      "slug": "saint-george-vc5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.893",
+    "lon": "-61.184"
+  },
+  "metadata": {},
+  "source": {}
+}

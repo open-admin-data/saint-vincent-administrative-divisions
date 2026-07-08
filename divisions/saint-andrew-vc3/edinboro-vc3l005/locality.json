@@ -1,0 +1,45 @@
+{
+  "id": "VC3L005",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Edinboro",
+    "en": "Edinboro",
+    "slug": "edinboro-vc3l005"
+  },
+  "code": {
+    "id": "VC3L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC3",
+    "level": 1,
+    "name": {
+      "local": "Saint Andrew",
+      "en": "Saint Andrew",
+      "slug": "saint-andrew-vc3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.16",
+    "lon": "-61.236"
+  },
+  "metadata": {},
+  "source": {}
+}

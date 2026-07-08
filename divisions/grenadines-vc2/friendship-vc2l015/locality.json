@@ -1,0 +1,45 @@
+{
+  "id": "VC2L015",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Friendship",
+    "en": "Friendship",
+    "slug": "friendship-vc2l015"
+  },
+  "code": {
+    "id": "VC2L015",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC2",
+    "level": 1,
+    "name": {
+      "local": "Grenadines",
+      "en": "Grenadines",
+      "slug": "grenadines-vc2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC2",
+      "level": 1,
+      "name": {
+        "local": "Grenadines",
+        "en": "Grenadines",
+        "slug": "grenadines-vc2"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.992",
+    "lon": "-61.239"
+  },
+  "metadata": {},
+  "source": {}
+}

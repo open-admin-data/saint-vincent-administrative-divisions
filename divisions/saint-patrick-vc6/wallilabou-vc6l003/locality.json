@@ -1,0 +1,45 @@
+{
+  "id": "VC6L003",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Wallilabou",
+    "en": "Wallilabou",
+    "slug": "wallilabou-vc6l003"
+  },
+  "code": {
+    "id": "VC6L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC6",
+    "level": 1,
+    "name": {
+      "local": "Saint Patrick",
+      "en": "Saint Patrick",
+      "slug": "saint-patrick-vc6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.248",
+    "lon": "-61.269"
+  },
+  "metadata": {},
+  "source": {}
+}

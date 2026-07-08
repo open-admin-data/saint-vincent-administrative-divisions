@@ -1,0 +1,45 @@
+{
+  "id": "VC5L022",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Liberty Lodge",
+    "en": "Liberty Lodge",
+    "slug": "liberty-lodge-vc5l022"
+  },
+  "code": {
+    "id": "VC5L022",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC5",
+    "level": 1,
+    "name": {
+      "local": "Saint George",
+      "en": "Saint George",
+      "slug": "saint-george-vc5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.166",
+    "lon": "-61.232"
+  },
+  "metadata": {},
+  "source": {}
+}

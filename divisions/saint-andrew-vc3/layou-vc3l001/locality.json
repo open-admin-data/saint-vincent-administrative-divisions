@@ -1,0 +1,45 @@
+{
+  "id": "VC3L001",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Layou",
+    "en": "Layou",
+    "slug": "layou-vc3l001"
+  },
+  "code": {
+    "id": "VC3L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC3",
+    "level": 1,
+    "name": {
+      "local": "Saint Andrew",
+      "en": "Saint Andrew",
+      "slug": "saint-andrew-vc3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC3",
+      "level": 1,
+      "name": {
+        "local": "Saint Andrew",
+        "en": "Saint Andrew",
+        "slug": "saint-andrew-vc3"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.189",
+    "lon": "-61.267"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,64 @@
+# Saint David — Saint Vincent and the Grenadines Administrative Divisions
+
+> 11 localitys
+> Code: VC4
+> Coordinates: 13.318, -61.201
+> Last updated: 2026-07-08. License: CC-BY-4.0.
+
+## Localitys
+
+### Chateaubelair
+
+Code: VC4L001, Coordinates: 13.283, -61.25
+
+
+### Cumberland
+
+Code: VC4L002, Coordinates: 13.267, -61.259
+
+
+### Fancy
+
+Code: VC4L003, Coordinates: 13.381, -61.169
+
+
+### Owia
+
+Code: VC4L011, Coordinates: 13.375, -61.144
+
+
+### Richmond
+
+Code: VC4L010, Coordinates: 13.303, -61.228
+
+
+### Richmond Vale
+
+Code: VC4L006, Coordinates: 13.284, -61.238
+
+
+### Rose Bank
+
+Code: VC4L004, Coordinates: 13.284, -61.258
+
+
+### Rosehall
+
+Code: VC4L005, Coordinates: 13.273, -61.242
+
+
+### Spring Village
+
+Code: VC4L009, Coordinates: 13.262, -61.251
+
+
+### Troumaka
+
+Code: VC4L007, Coordinates: 13.28, -61.258
+
+
+### Wallibou
+
+Code: VC4L008, Coordinates: 13.312, -61.232
+
+

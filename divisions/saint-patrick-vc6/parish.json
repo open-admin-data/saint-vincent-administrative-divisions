@@ -1,0 +1,33 @@
+{
+  "id": "VC6",
+  "level": 1,
+  "level_name": {
+    "local": "Parish",
+    "en": "Parish"
+  },
+  "name": {
+    "local": "Saint Patrick",
+    "en": "Saint Patrick",
+    "slug": "saint-patrick-vc6"
+  },
+  "code": {
+    "id": "VC6",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.238",
+    "lon": "-61.237"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/vc/parishes/saint-patrick-vc6/",
+    "api": "https://openadmindata.org/api/vc/"
+  }
+}

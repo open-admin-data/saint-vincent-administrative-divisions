@@ -1,0 +1,45 @@
+{
+  "id": "VC6L001",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Barrouallie",
+    "en": "Barrouallie",
+    "slug": "barrouallie-vc6l001"
+  },
+  "code": {
+    "id": "VC6L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC6",
+    "level": 1,
+    "name": {
+      "local": "Saint Patrick",
+      "en": "Saint Patrick",
+      "slug": "saint-patrick-vc6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC6",
+      "level": 1,
+      "name": {
+        "local": "Saint Patrick",
+        "en": "Saint Patrick",
+        "slug": "saint-patrick-vc6"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.237",
+    "lon": "-61.273"
+  },
+  "metadata": {},
+  "source": {}
+}

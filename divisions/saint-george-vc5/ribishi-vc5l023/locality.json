@@ -1,0 +1,45 @@
+{
+  "id": "VC5L023",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Ribishi",
+    "en": "Ribishi",
+    "slug": "ribishi-vc5l023"
+  },
+  "code": {
+    "id": "VC5L023",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC5",
+    "level": 1,
+    "name": {
+      "local": "Saint George",
+      "en": "Saint George",
+      "slug": "saint-george-vc5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.133",
+    "lon": "-61.183"
+  },
+  "metadata": {},
+  "source": {}
+}

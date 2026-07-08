@@ -1,0 +1,144 @@
+# Saint George — Saint Vincent and the Grenadines Administrative Divisions
+
+> 27 localitys
+> Code: VC5
+> Coordinates: 13.166, -61.187
+> Last updated: 2026-07-08. License: CC-BY-4.0.
+
+## Localitys
+
+### Adelphi
+
+Code: VC5L008, Coordinates: 13.19, -61.139
+
+
+### Arnos Vale
+
+Code: VC5L016, Coordinates: 13.142, -61.208
+
+
+### Belmont
+
+Code: VC5L003, Coordinates: 13.005, -61.237
+
+
+### Belmont
+
+Code: VC5L013, Coordinates: 13.15, -61.183
+
+
+### Biabou
+
+Code: VC5L002, Coordinates: 13.2, -61.133
+
+
+### Brighton Village
+
+Code: VC5L015, Coordinates: 13.136, -61.175
+
+
+### Calliaqua
+
+Code: VC5L025, Coordinates: 13.129, -61.192
+
+
+### Camden Park
+
+Code: VC5L019, Coordinates: 13.167, -61.233
+
+
+### Chauncey
+
+Code: VC5L020, Coordinates: 13.167, -61.233
+
+
+### Cheltenham
+
+Code: VC5L007, Coordinates: 12.893, -61.184
+
+
+### Derrick
+
+Code: VC5L014, Coordinates: 12.992, -61.262
+
+
+### Dovers
+
+Code: VC5L001, Coordinates: 12.883, -61.183
+
+
+### Greathead
+
+Code: VC5L017, Coordinates: 13.142, -61.224
+
+
+### Greiggs
+
+Code: VC5L018, Coordinates: 13.2, -61.15
+
+
+### Liberty Lodge
+
+Code: VC5L022, Coordinates: 13.166, -61.232
+
+
+### Lovell Village
+
+Code: VC5L012, Coordinates: 12.884, -61.188
+
+
+### Lower Bay
+
+Code: VC5L026, Coordinates: 12.996, -61.246
+
+
+### Mesopotamia
+
+Code: VC5L005, Coordinates: 13.167, -61.167
+
+
+### Montrose
+
+Code: VC5L021, Coordinates: 13.167, -61.233
+
+
+### Peruvian Vale
+
+Code: VC5L004, Coordinates: 13.177, -61.144
+
+
+### Prospect
+
+Code: VC5L009, Coordinates: 13.131, -61.175
+
+
+### Questelles
+
+Code: VC5L011, Coordinates: 13.167, -61.233
+
+
+### Retreat
+
+Code: VC5L006, Coordinates: 12.999, -61.243
+
+
+### Ribishi
+
+Code: VC5L023, Coordinates: 13.133, -61.183
+
+
+### Richland Park
+
+Code: VC5L024, Coordinates: 13.2, -61.167
+
+
+### Stubbs
+
+Code: VC5L010, Coordinates: 13.148, -61.159
+
+
+### Villa
+
+Code: VC5L027, Coordinates: 13.134, -61.2
+
+

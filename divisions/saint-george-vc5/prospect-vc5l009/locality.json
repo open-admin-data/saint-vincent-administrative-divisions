@@ -1,0 +1,45 @@
+{
+  "id": "VC5L009",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Prospect",
+    "en": "Prospect",
+    "slug": "prospect-vc5l009"
+  },
+  "code": {
+    "id": "VC5L009",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC5",
+    "level": 1,
+    "name": {
+      "local": "Saint George",
+      "en": "Saint George",
+      "slug": "saint-george-vc5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.131",
+    "lon": "-61.175"
+  },
+  "metadata": {},
+  "source": {}
+}

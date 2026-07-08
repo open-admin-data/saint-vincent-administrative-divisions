@@ -1,0 +1,45 @@
+{
+  "id": "VC5L008",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Adelphi",
+    "en": "Adelphi",
+    "slug": "adelphi-vc5l008"
+  },
+  "code": {
+    "id": "VC5L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC5",
+    "level": 1,
+    "name": {
+      "local": "Saint George",
+      "en": "Saint George",
+      "slug": "saint-george-vc5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.19",
+    "lon": "-61.139"
+  },
+  "metadata": {},
+  "source": {}
+}

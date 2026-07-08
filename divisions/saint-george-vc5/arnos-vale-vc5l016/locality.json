@@ -1,0 +1,45 @@
+{
+  "id": "VC5L016",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Arnos Vale",
+    "en": "Arnos Vale",
+    "slug": "arnos-vale-vc5l016"
+  },
+  "code": {
+    "id": "VC5L016",
+    "iso": null
+  },
+  "parent": {
+    "id": "VC5",
+    "level": 1,
+    "name": {
+      "local": "Saint George",
+      "en": "Saint George",
+      "slug": "saint-george-vc5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VC5",
+      "level": 1,
+      "name": {
+        "local": "Saint George",
+        "en": "Saint George",
+        "slug": "saint-george-vc5"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.142",
+    "lon": "-61.208"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "VC1L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Byera Village",
+      "en": "Byera Village",
+      "slug": "byera-village-vc1l002"
+    },
+    "code": {
+      "id": "VC1L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.25",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Caratal Village",
+      "en": "Caratal Village",
+      "slug": "caratal-village-vc1l013"
+    },
+    "code": {
+      "id": "VC1L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.284",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chapmans",
+      "en": "Chapmans",
+      "slug": "chapmans-vc1l012"
+    },
+    "code": {
+      "id": "VC1L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.292",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chapmans",
+      "en": "Chapmans",
+      "slug": "chapmans-vc1l017"
+    },
+    "code": {
+      "id": "VC1L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.286",
+      "lon": "-61.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Colonarie",
+      "en": "Colonarie",
+      "slug": "colonarie-vc1l014"
+    },
+    "code": {
+      "id": "VC1L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.24",
+      "lon": "-61.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Friendly",
+      "en": "Friendly",
+      "slug": "friendly-vc1l010"
+    },
+    "code": {
+      "id": "VC1L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.238",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Georgetown",
+      "en": "Georgetown",
+      "slug": "georgetown-vc1l001"
+    },
+    "code": {
+      "id": "VC1L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.288",
+      "lon": "-61.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "London",
+      "en": "London",
+      "slug": "london-vc1l003"
+    },
+    "code": {
+      "id": "VC1L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.34",
+      "lon": "-61.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L020",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mt Grenan",
+      "en": "Mt Grenan",
+      "slug": "mt-grenan-vc1l020"
+    },
+    "code": {
+      "id": "VC1L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.233",
+      "lon": "-61.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "New Sandy Bay Village",
+      "en": "New Sandy Bay Village",
+      "slug": "new-sandy-bay-village-vc1l015"
+    },
+    "code": {
+      "id": "VC1L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.351",
+      "lon": "-61.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "North Union",
+      "en": "North Union",
+      "slug": "north-union-vc1l008"
+    },
+    "code": {
+      "id": "VC1L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.217",
+      "lon": "-61.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "O'Briens",
+      "en": "O'Briens",
+      "slug": "o-briens-vc1l018"
+    },
+    "code": {
+      "id": "VC1L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.285",
+      "lon": "-61.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L019",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Orange Hill",
+      "en": "Orange Hill",
+      "slug": "orange-hill-vc1l019"
+    },
+    "code": {
+      "id": "VC1L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.314",
+      "lon": "-61.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Overland",
+      "en": "Overland",
+      "slug": "overland-vc1l005"
+    },
+    "code": {
+      "id": "VC1L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.334",
+      "lon": "-61.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rabaka",
+      "en": "Rabaka",
+      "slug": "rabaka-vc1l016"
+    },
+    "code": {
+      "id": "VC1L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.3",
+      "lon": "-61.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sans Souci",
+      "en": "Sans Souci",
+      "slug": "sans-souci-vc1l007"
+    },
+    "code": {
+      "id": "VC1L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.224",
+      "lon": "-61.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Silver Spoon",
+      "en": "Silver Spoon",
+      "slug": "silver-spoon-vc1l006"
+    },
+    "code": {
+      "id": "VC1L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.254",
+      "lon": "-61.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "South Rivers",
+      "en": "South Rivers",
+      "slug": "south-rivers-vc1l011"
+    },
+    "code": {
+      "id": "VC1L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.246",
+      "lon": "-61.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Turema",
+      "en": "Turema",
+      "slug": "turema-vc1l009"
+    },
+    "code": {
+      "id": "VC1L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.321",
+      "lon": "-61.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VC1L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Waterloo",
+      "en": "Waterloo",
+      "slug": "waterloo-vc1l004"
+    },
+    "code": {
+      "id": "VC1L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VC1",
+      "level": 1,
+      "name": {
+        "local": "Charlotte",
+        "en": "Charlotte",
+        "slug": "charlotte-vc1"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VC1",
+        "level": 1,
+        "name": {
+          "local": "Charlotte",
+          "en": "Charlotte",
+          "slug": "charlotte-vc1"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.309",
+      "lon": "-61.124"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
