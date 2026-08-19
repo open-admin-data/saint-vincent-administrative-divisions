@@ -3,7 +3,7 @@
 > 9 localitys
 > Code: VC3
 > Coordinates: 13.194, -61.24
-> Last updated: 2026-07-08. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Localitys
 
