@@ -3,7 +3,7 @@
 > 18 localitys
 > Code: VC2
 > Coordinates: 12.601, -61.43
-> Last updated: 2026-08-19. License: CC-BY-4.0.
+> Last updated: 2026-08-20. License: CC-BY-4.0.
 
 ## Localitys
 

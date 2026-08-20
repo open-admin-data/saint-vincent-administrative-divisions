@@ -11,9 +11,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-08-19 |
+| Last Updated | 2026-08-20 |
 | Website | [openadmindata.org/vc](https://openadmindata.org/vc/) |
 | API | [openadmindata.org/api/vc](https://openadmindata.org/api/vc/) |
+| Flag | [PNG](https://onlygames.me/flags-png/vc/) · [SVG](https://onlygames.me/flags-svg/vc/) · [PDF](https://onlygames.me/flags-pdf/vc/) |
 | National Anthem | [🎵 Listen & Download Saint Vincent and the Grenadines National Anthem MP3](https://onlygames.me/national-anthems/vc/) |
 
 ## Browse by Parish
