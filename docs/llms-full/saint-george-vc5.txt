@@ -3,7 +3,7 @@
 > 27 localitys
 > Code: VC5
 > Coordinates: 13.166, -61.187
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Localitys
 
